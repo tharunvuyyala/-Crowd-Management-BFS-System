@@ -8,9 +8,10 @@ The **Crowd Management System** is a summer training project developed at Lovely
 
 **Team Members**:  
 - Manchikanti Meghavardhan Reddy (12318864, optimized Java implementation and input handling)  
-- Prakriti Singh (12308985)  
 - Prateek Kumar Sinha (12321106)  
 - Lokesh Kumar Reddy (12301738)
+- Vuyyala Tharun Kumar Reddy(12322661)
+
 
 **Mentors**: Anshu Sharma, Shilpa Sharma, Chirag Sharma.
 **Course Code**: To be specified.
