@@ -1,10 +1,10 @@
-# Crow-Management-BFS-System
+# Crowd-Management-BFS-System
 Crowd Management System using BFS for LPU Summer Training 2025
 
 # Crowd Management System Using Zone-Based BFS Graph Traversal
 
 ## Project Overview
-The **Crowd Management System** is a summer training project developed at Lovely Professional University (LPU), School of Computer Science and Engineering, during June-July 2025. The system addresses safety concerns in crowded venues (e.g., LPU fests, temples,malls etc) by modeling venues as graphs, using Breadth-First Search (BFS) to find safe paths avoiding overcrowded zones (crowd > 100). It features real-time crowd updates, cloud analytics, and a React-based GUI for visualization, with an optimized input system to ensure seamless user interaction.
+The **Crowd Management System** is a summer training project developed at Lovely Professional University (LPU), School of Computer Science and Engineering, during June-July 2025. The system addresses safety concerns in crowded venues (e.g., LPU fests, temples, malls etc) by modeling venues as graphs, using Breadth-First Search (BFS) to find safe paths avoiding overcrowded zones (crowd > 100). It features real-time crowd updates, cloud analytics, and a React-based GUI for visualization, with an optimized input system to ensure seamless user interaction.
 
 **Team Members**:  
 - Manchikanti Meghavardhan Reddy (12318864, optimized Java implementation and input handling)  
@@ -39,3 +39,4 @@ The **Crowd Management System** is a summer training project developed at Lovely
 - **Hardware**: Laptop with 4GB RAM, 1GHz CPU
 - **Software**: Java 8+, GCC, Node.js, Chrome browser
 - **OS**: Windows, Linux, or Mac
+
